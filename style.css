@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: system-ui, sans-serif;
+}
+
+.card {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+  background: #1e293b;
+  border-radius: 16px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+header {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+h1 {
+  margin: 0 auto 0 0;
+  font-size: 1.4rem;
+}
+
+select {
+  padding: 6px;
+  background: #0f172a;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+  border-radius: 6px;
+}
+
+svg {
+  width: 100%;
+  align-self: start;
+  background: #0f172a;
+  border-radius: 12px;
+}
+
+line {
+  stroke: #475569;
+  stroke-width: 4;
+}
+
+polyline {
+  fill: none;
+  stroke: #38bdf8;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+circle {
+  fill: #e2e8f0;
+}
+
+text {
+  fill: #e2e8f0;
+  font-size: 13px;
+  text-anchor: middle;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 650px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+}

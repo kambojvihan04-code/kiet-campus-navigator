@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KIET Campus Navigator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>KIET Campus Navigator</h1>
+      <label>From <select id="from"></select></label>
+      <label>To <select id="to"></select></label>
+    </header>
+    <svg id="map" viewBox="0 0 520 320"></svg>
+    <aside>
+      <h2 id="summary"></h2>
+      <ol id="steps"></ol>
+    </aside>
+  </main>
+  <script src="routes.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
